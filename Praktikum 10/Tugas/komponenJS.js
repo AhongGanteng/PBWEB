@@ -30,15 +30,12 @@ class kartuKomentar extends HTMLElement {
             </div>
         `;
 
-        // Mengambil data dari atribut
         const nama = this.getAttribute("nama") ?? "";
         const pesan = this.getAttribute("pesan") ?? "";
 
-        // Menampilkan nama dan pesan
         this.querySelector(".pesan").textContent =
             nama + ": " + pesan;
 
-        // Tombol Like
         const tombolLike = this.querySelector(".btn-like");
 
         tombolLike.textContent = `Like (${this.#like})`;
@@ -48,16 +45,11 @@ class kartuKomentar extends HTMLElement {
             tombolLike.textContent = `Like (${this.#like})`;
         });
 
-        // Tombol Hapus
         this.querySelector(".btn-hapus").addEventListener("click", () => {
-            // Simpan informasi komentar sebelum dihapus
             const wadah = this.parentElement;
             const id = this.getAttribute("id");
-
-            // Hapus komentar dari tampilan
             this.remove();
 
-            // Ambil kembali komentar dari API setelah 3 detik
             setTimeout(async () => {
                 try {
                     const response = await fetch(BASE + "/" + id);
@@ -67,8 +59,6 @@ class kartuKomentar extends HTMLElement {
                     }
 
                     const post = await response.json();
-
-                    // Buat kembali Custom Element
                     const kartu = document.createElement("kartu-komentar");
 
                     kartu.setAttribute("nama", post.name);
