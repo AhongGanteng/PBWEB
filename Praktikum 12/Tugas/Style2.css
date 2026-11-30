@@ -1,0 +1,376 @@
+#Portofolio, #Komentar { 
+    padding: 0 50px; 
+}
+.form-fitur { 
+    display: grid; 
+    gap: 12px; 
+    margin: 20px 0; 
+}
+.form-fitur label { 
+    display: grid; 
+    gap: 6px; 
+    font-family: Arial, sans-serif; 
+}
+.form-fitur input, .form-fitur textarea  {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #D8D9CD;
+    border-radius: 5px;
+    background-color: #FFFDF7;
+    color: #292C27;
+    font: inherit;
+}
+.form-fitur textarea { 
+    resize: vertical; 
+}
+.form-fitur button { 
+    justify-self: start; 
+    margin: 0; 
+}
+.pesan-error { 
+    color: #A12A2A; 
+    min-height: 1.6em; 
+    margin: 0; 
+}
+
+#daftar-komentar { 
+    display: block; 
+    list-style: none; 
+}
+#daftar-komentar li {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    margin: 12px 0;
+    background-color: #FFFDF7;
+    border-radius: 8px;
+}
+#daftar-komentar p { 
+    flex: 1; 
+    min-width: 0; 
+    margin: 0; 
+    overflow-wrap: anywhere; 
+}
+#daftar-komentar button { 
+    margin: 0; 
+}
+#daftar-portofolio article { 
+    overflow-wrap: anywhere; 
+}
+#kembali-atas { 
+    display: none; 
+    position: fixed; 
+    right: 16px; 
+    bottom: 16px; 
+    z-index: 1001; }
+
+body.dark-mode { 
+    background-color: #1E241F; 
+    color: #F6F3EB; 
+}
+body.dark-mode h2, body.dark-mode h3, body.dark-mode #MySkill .kumpulanArticle article h3, body.dark-mode aside p { 
+    color: #F6F3EB; 
+}
+body.dark-mode p, body.dark-mode .MedSos { 
+    color: #C0C7BA; 
+}
+body.dark-mode .Ahong { 
+    color: #B7CBA6; 
+}
+body.dark-mode .FotoDiriKu, body.dark-mode .kumpulanArticle article, body.dark-mode .biodata > div, body.dark-mode aside,
+body.dark-mode #Jadwalku, body.dark-mode #daftar-komentar li { 
+    background-color: #283129; 
+}
+body.dark-mode footer { 
+    background-color: #1E241F; 
+}
+body.dark-mode .tableHobi td { 
+    background-color: #283129; color: #F6F3EB; 
+}
+body.dark-mode .form-fitur input, body.dark-mode .form-fitur textarea {
+    background-color: #283129;
+    color: #F6F3EB;
+    border-color: #526049;
+}
+body.dark-mode .pesan-error { 
+    color: #FFB3AC; 
+}
+
+@media (max-width: 1024px) {
+    #Portofolio, #Komentar { 
+        padding: 0; 
+    }
+}
+.menu-sosial {
+    position: relative;
+    display: inline-block;
+}
+
+.menu-sosial .listMedSos {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    z-index: 10;
+    min-width: 160px;
+    padding: 12px;
+    gap: 8px;
+    background-color: #FFFDF7;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px #00000020;
+}
+
+.menu-sosial .listMedSos.terbuka {
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-sosial .MedSos {
+    display: block;
+    padding: 6px;
+    color: #455B43;
+}
+
+body.dark-mode .menu-sosial .listMedSos {
+    background-color: #283129;
+}
+
+body.dark-mode .menu-sosial .MedSos {
+    color: #F6F3EB;
+}
+
+.form-fitur input:invalid, .form-fitur textarea:invalid {
+    border: 2px solid #d9534f;
+}
+
+.form-fitur input:valid, .form-fitur textarea:valid {
+    border: 2px solid #5cb85c;
+}
+
+:root {
+    --warna-latar: #EAF1F5;
+    --warna-panel: #FFFFFF;
+
+    --warna-teks: #231F20;
+    --warna-keterangan: #6D625A;
+
+    --warna-border: #E8DED2;
+    --warna-latar-aktif: #F7EFE3;
+
+    --warna-jingga: #E0862F;
+    --warna-kuning: #F5EB0C;
+    --warna-merah-tua: #90282C;
+
+    --warna-tombol: #90282C;
+    --warna-teks-tombol: #FFFFFF;
+
+    --warna-bayangan: #231F2005;
+}
+
+body {
+    margin: 0;
+    background: var(--warna-latar);
+    color: var(--warna-teks);
+}
+
+/* ================== Halaman Login ================== */
+
+#form-login header {
+    padding: 24px;
+    background: var(--warna-panel);
+    border-bottom: 4px solid var(--warna-jingga);
+    text-align: center;
+}
+
+#form-login header > div {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+#form-login header img {
+    width: 70px;
+    height: auto;
+}
+
+#form-login header h1 {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 28px;
+}
+
+#form-login {
+    min-height: 100vh;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(129, 54, 72, 0.99),
+            rgba(35, 31, 32, 0.45)
+        );
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+}
+
+#form-login .login-layout {
+    width: calc(100% - 40px);
+    max-width: 1000px;
+    margin: auto;
+    padding: 32px 0;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 48px;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    text-align: left;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+#form-login .login-layout h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: normal;
+    margin: 0 0 12px;
+}
+
+#form-login .login-layout p {
+    color: var(--warna-latar-aktif);
+    line-height: 1.6;
+}
+
+#form-login .login-welcome h2 {
+    font-size: 40px;
+    line-height: 1.2;
+    color: var(--warna-panel);
+}
+
+#form-login .login-welcome .login-kicker {
+    color: var(--warna-kuning);
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+#form-login .login-welcome .login-motto {
+    display: inline-block;
+    color: var(--warna-kuning);
+    border-bottom: 3px solid var(--warna-jingga);
+    padding-bottom: 6px;
+}
+
+#form-login .login-card {
+    background: var(--warna-panel);
+    color: var(--warna-teks);
+    border: 1px solid var(--warna-border);
+    border-radius: 12px;
+    padding: 32px;
+    box-shadow: 0 6px 20px var(--warna-bayangan);
+}
+
+#form-login .login-card h2 {
+    font-size: 28px;
+}
+
+#form-login .login-card > p {
+    margin-bottom: 24px;
+    font-size: 14px;
+    color: var(--warna-teks);
+}
+
+#form-login .login-card label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+#form-login .login-card input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid var(--warna-border);
+    border-radius: 6px;
+    background: var(--warna-panel);
+    color: var(--warna-teks);
+    font: inherit;
+}
+
+#form-login .login-card small {
+    display: block;
+    margin-top: 8px;
+    color: var(--warna-keterangan);
+}
+
+#form-login .login-card button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    border: 0;
+    border-radius: 6px;
+    background: var(--warna-tombol);
+    color: var(--warna-teks-tombol);
+    font: inherit;
+    cursor: pointer;
+}
+
+#form-login .login-card .ingat-saya, #form-login .login-card .lihat {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+#form-login .login-card .ingat-saya input, #form-login .login-card .lihat input {
+    width: auto;
+    padding: 0;
+    flex: 0 0 auto;
+}
+
+.profil-pengguna {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.profil-pengguna img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profil-pengguna p,
+.profil-pengguna small {
+    display: block;
+    margin: 0;
+    color: var(--warna-btnPutih);
+}
+
+@media (max-width: 700px) {
+    #form-login .login-layout {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        margin: 24px auto;
+    }
+
+    #form-login .login-welcome h2 {
+        font-size: 32px;
+    }
+
+    #form-login .login-card {
+        padding: 24px;
+    }
+}
+
+#form-portofolio[hidden] {
+    display: none;
+}

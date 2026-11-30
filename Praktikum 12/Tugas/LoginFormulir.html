@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="Style2.css">
+    <script src="auth.js" defer></script>
+    <script src="login.js" defer></script>
+</head>
+<body id="body-login">
+    <form id="form-login" method="post">
+        <header>
+            <div id="judul-login">
+                <h1>Login Form</h1>
+            </div>
+        </header>
+        <main class="login-layout">
+            <section class="login-welcome">
+                
+            </section>
+            <div class="login-card">
+                <h2>Selamat datang.</h2>
+                <p id="pesan-welcome">
+                    Gunakan Username dan Password akun mu untuk login
+                </p>
+                <label for="username">Username: </label>
+                <input id="username" name="username" type="text" inputmode="text" minlength="1" placeholder="Masukkan username" required>
+                <label for="password">Password: </label>
+                <input id="password" name="password" type="password" inputmode="text" minlength="8" placeholder="Masukkan password" required>
+                <label class="lihat">
+                    <input type="checkbox" id="lihat" name="lihat">Tampilkan password</label>
+                <label class="ingat-saya">
+                    <input type="checkbox" id="ingat-saya" name="ingat-saya">Ingat saya di perangkat ini
+                </label>
+                <p id="pesan"></p>
+                <button type="submit" id="btn-login">Login</button>
+                <button type="button" id="btn-tamu">Mode tamu</button>
+            </div>
+        </main>
+    </form>
+</body>
+</html>
